@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-alibaba
-  version: "4.0.0"
+  version: "4.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_alibaba-${{ version }}.tar.gz
-  sha256: 498d39f81a65a946351573d51c07e0c48d0b462ebae17aea1254bca054e9c895
+  sha256: 15508f672c7fd003d0f09bd37591284e2dfd9e397a9645f1aba645e467302137
 
 build:
   noarch: python
